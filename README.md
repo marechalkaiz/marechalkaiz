@@ -48,16 +48,9 @@ Here are some ideas to get you started:
   <details>
     <summary> <code>(Click to expand) Interests:</code> </summary>
     <blockquote>
-      Mathematical Physics (including topics like: Functional Analysis
-      - Linear Algebra
-      - Calculus
-      - Differential Equations
-      - Tensor Calculus
-      - Group Theory
-      - Topology)
+      Mathematical Physics
       - Discrete Mathematics
       - Statistics
-      - Astrophysics
       - Information Theory
       - Data Engineering
       - Data Mining
@@ -68,6 +61,7 @@ Here are some ideas to get you started:
       - AI
       - Machine Learning
       - MLOps
+      - Backend Development
       - Distributed Systems
       - Scientific Computing
       - Quantum Computing
@@ -98,7 +92,7 @@ Here are some ideas to get you started:
   <h3>Programming</h3> 
   <p>
     <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=python,php,js,ts,c,cpp,go,java,rust" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=python,php,js,ts,c,cpp,go,java,kotlin,elixir" />
     </a>
   </p>
 
@@ -126,7 +120,7 @@ Here are some ideas to get you started:
   <h3>Backend</h3> 
   <p>
     <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=laravel,nodejs,bun,elysia,gin,fastapi,spring,actix" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=laravel,nodejs,bun,elysia,gin,fastapi,spring" />
     </a>
   </p>
 
