@@ -85,72 +85,57 @@ Here are some ideas to get you started:
 <details>
   <summary>
     <h2>
-      🖥️ Tech Stack
+      🖥️ Tech Stack I Use Frequently (and Currently Learning)
     </h2>
   </summary>
 
-  <h3>Programming</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=python,php,js,ts,c,cpp,go,java,kotlin,elixir" />
-    </a>
-  </p>
-
-  <h3>Scripting</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=bash,powershell" />
-    </a>
-  </p>
-  
+  <h3>Programming Languages<h3> 
+    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB">
+    <img src="https://img.shields.io/badge/php-lavender?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4">
+    <img src="https://img.shields.io/badge/go-cyan?style=for-the-badge&logo=go&logoColor=%23FFFFFF&color=%2300ADD8">
+    <img src="https://img.shields.io/badge/typescript-blue?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF&color=%233178C6">
+    <img src="https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk&logoColor=%23FFFFFF&color=%23000000">
+    <img src="https://img.shields.io/badge/rust-black?style=for-the-badge&logo=rust&logoColor=%23FFFFFF&color=%23000000">
+    <img src="https://img.shields.io/badge/elixir-purple?style=for-the-badge&logo=elixir&logoColor=%23FFFFFF&color=%234B275F">
+    <img src="https://img.shields.io/badge/shell-green?style=for-the-badge&logo=gnubash&logoColor=%23FFFFFF&color=%234EAA25">
+    
   <h3>Data Science, AI, and ML</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,polars,scipy,jax,scikitlearn,pytorch,tensorflow,jupyter,opencv,matplotlib,seaborn" />
-    </a>
-  </p>
+    <img src="https://img.shields.io/badge/numpy-turquoise?style=for-the-badge&logo=numpy&logoColor=%23FFFFFF&color=%23013243">
+    <img src="https://img.shields.io/badge/pandas-blue?style=for-the-badge&logo=pandas&logoColor=%23FFFFFF&color=%23150458">
+    <img src="https://img.shields.io/badge/polars-blue?style=for-the-badge&logo=polars&logoColor=%23FFFFFF&color=%230075FF">
+    <img src="https://img.shields.io/badge/scikit%20learn-orange?style=for-the-badge&logo=scikitlearn&logoColor=%23FFFFFF&color=%23F7931E">
+    <img src="https://img.shields.io/badge/pytorch-vermillion?style=for-the-badge&logo=pytorch&logoColor=%23FFFFFF&color=%23EE4C2C">
+    <img src="https://img.shields.io/badge/jupyter-orange?style=for-the-badge&logo=jupyter&logoColor=%23FFFFFF&color=%23F37626">
 
   <h3>Frontend</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,react,tailwind,bootstrap,vue" />
-    </a>
-  </p>
+    <img src="https://img.shields.io/badge/tailwind-cyan?style=for-the-badge&logo=tailwindcss&logoColor=%23FFFFFF&color=%2306B6D4">
+    <img src="https://img.shields.io/badge/react-cyan?style=for-the-badge&logo=react&logoColor=%23000000&color=%2361DAFB">
+    <img src="https://img.shields.io/badge/vue-green?style=for-the-badge&logo=vuedotjs&logoColor=%23FFFFFF&color=%234FC08D">
+    <img src="https://img.shields.io/badge/tanstack-ivory?style=for-the-badge&logo=tanstack&logoColor=%23000000&color=%23ECE8D1">
+    
+  <h3>Backend</h3>
+    <img src="https://img.shields.io/badge/node.js-cyan?style=for-the-badge&logo=nodedotjs&logoColor=%23FFFFFF&color=%235FA04E">
+    <img src="https://img.shields.io/badge/express-black?style=for-the-badge&logo=express&logoColor=%23FFFFFF&color=%230A0A0A">
+    <img src="https://img.shields.io/badge/nestjs-pink?style=for-the-badge&logo=nestjs&logoColor=%23FFFFFF&color=%23E0234E">
+    <img src="https://img.shields.io/badge/fastify-black?style=for-the-badge&logo=fastify&logoColor=%23FFFFFF&color=%23000000">
+    <img src="https://img.shields.io/badge/hono-orange?style=for-the-badge&logo=hono&logoColor=%23FFFFFF&color=%23E36002">
+    <img src="https://img.shields.io/badge/laravel-red?style=for-the-badge&logo=laravel&logoColor=%23FFFFFF&color=%23FF2D20">
+    <img src="https://img.shields.io/badge/gin-blue?style=for-the-badge&logo=gin&logoColor=%23FFFFFF&color=%23008ECF">
+    <img src="https://img.shields.io/badge/spring-green?style=for-the-badge&logo=spring&logoColor=%23FFFFFF&color=%236DB33F">
+    <img src="https://img.shields.io/badge/actix-black?style=for-the-badge&logo=actix&logoColor=%23FFFFFF&color=%23000000">
 
-  <h3>Backend</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=laravel,nodejs,bun,elysia,gin,fastapi,spring" />
-    </a>
-  </p>
-
-  <h3>Database</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,sqlite,mysql,mongodb,duckdb,redis" />
-    </a>
-  </p>
+  <h3>Database, Cache, and Message Broker</h3> 
+    <img src="https://img.shields.io/badge/mongodb-green?style=for-the-badge&logo=mongodb&logoColor=%23FFFFFF&color=%2347A248">
+    <img src="https://img.shields.io/badge/postgresql-blue?style=for-the-badge&logo=postgresql&logoColor=%23FFFFFF&color=%234169E1">
+    <img src="https://img.shields.io/badge/mysql-blue?style=for-the-badge&logo=mysql&logoColor=%23FFFFFF&color=%234479A1">
+    <img src="https://img.shields.io/badge/redis-red?style=for-the-badge&logo=redis&logoColor=%23FFFFFF&color=%23FF4438">
+    <img src="https://img.shields.io/badge/rabbitmq-orange?style=for-the-badge&logo=rabbitmq&logoColor=%23FFFFFF&color=%23FF6600">
 
   <h3>DevOps</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=podman,kubernetes" />
-    </a>
-  </p>
-
-  <h3>Operating Systems</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=arch,ubuntu,windows" />
-    </a>
-  </p>
-
-  <h3>Miscellaneous</h3> 
-  <p>
-    <a href="">
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=git,wsl,vscode,vscodium,vim,neovim,postman" />
-    </a>
-  </p>
+    <img src="https://img.shields.io/badge/podman-purple?style=for-the-badge&logo=podman&logoColor=%23FFFFFF&color=%23892CA0">
+    <img src="https://img.shields.io/badge/kubernetes-blue?style=for-the-badge&logo=kubernetes&logoColor=%23FFFFFF&color=%23326CE5">
+    <img src="https://img.shields.io/badge/ansible-red?style=for-the-badge&logo=ansible&logoColor=%23FFFFFF&color=%23EE0000">
+    <img src="https://img.shields.io/badge/prometheus-orange?style=for-the-badge&logo=prometheus&logoColor=%23FFFFFF&color=%23E6522C">
 
 </details>
 <!-- <p align="center">
