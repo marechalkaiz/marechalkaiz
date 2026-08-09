@@ -85,15 +85,18 @@ Here are some ideas to get you started:
 <details>
   <summary>
     <h2>
-      🖥️ Tech Stack I Use Frequently (and Currently Learning)
+      🖥️ Tech Stack
     </h2>
+    <p>
+      Stuff I would like to use, including those I'm currently learning.
+    </p>
   </summary>
 
   <h3>Programming Languages<h3> 
-    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB">
-    <img src="https://img.shields.io/badge/php-lavender?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4">
-    <img src="https://img.shields.io/badge/go-cyan?style=for-the-badge&logo=go&logoColor=%23FFFFFF&color=%2300ADD8">
     <img src="https://img.shields.io/badge/typescript-blue?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF&color=%233178C6">
+    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB">
+    <!-- <img src="https://img.shields.io/badge/php-lavender?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4"> -->
+    <img src="https://img.shields.io/badge/go-cyan?style=for-the-badge&logo=go&logoColor=%23FFFFFF&color=%2300ADD8">
     <img src="https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk&logoColor=%23FFFFFF&color=%23000000">
     <img src="https://img.shields.io/badge/rust-black?style=for-the-badge&logo=rust&logoColor=%23FFFFFF&color=%23000000">
     <img src="https://img.shields.io/badge/elixir-purple?style=for-the-badge&logo=elixir&logoColor=%23FFFFFF&color=%234B275F">
@@ -115,11 +118,10 @@ Here are some ideas to get you started:
     
   <h3>Backend</h3>
     <img src="https://img.shields.io/badge/node.js-cyan?style=for-the-badge&logo=nodedotjs&logoColor=%23FFFFFF&color=%235FA04E">
-    <img src="https://img.shields.io/badge/express-black?style=for-the-badge&logo=express&logoColor=%23FFFFFF&color=%230A0A0A">
     <img src="https://img.shields.io/badge/nestjs-pink?style=for-the-badge&logo=nestjs&logoColor=%23FFFFFF&color=%23E0234E">
     <img src="https://img.shields.io/badge/fastify-black?style=for-the-badge&logo=fastify&logoColor=%23FFFFFF&color=%23000000">
     <img src="https://img.shields.io/badge/hono-orange?style=for-the-badge&logo=hono&logoColor=%23FFFFFF&color=%23E36002">
-    <img src="https://img.shields.io/badge/laravel-red?style=for-the-badge&logo=laravel&logoColor=%23FFFFFF&color=%23FF2D20">
+    <!-- <img src="https://img.shields.io/badge/laravel-red?style=for-the-badge&logo=laravel&logoColor=%23FFFFFF&color=%23FF2D20"> -->
     <img src="https://img.shields.io/badge/gin-blue?style=for-the-badge&logo=gin&logoColor=%23FFFFFF&color=%23008ECF">
     <img src="https://img.shields.io/badge/spring-green?style=for-the-badge&logo=spring&logoColor=%23FFFFFF&color=%236DB33F">
     <img src="https://img.shields.io/badge/actix-black?style=for-the-badge&logo=actix&logoColor=%23FFFFFF&color=%23000000">
