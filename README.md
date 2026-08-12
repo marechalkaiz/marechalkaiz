@@ -93,11 +93,10 @@ Here are some ideas to get you started:
   </summary>
 
   <h3>Programming Languages<h3> 
-    <img src="https://img.shields.io/badge/typescript-blue?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF&color=%233178C6">
-    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB">
-    <!-- <img src="https://img.shields.io/badge/php-lavender?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4"> -->
     <img src="https://img.shields.io/badge/go-cyan?style=for-the-badge&logo=go&logoColor=%23FFFFFF&color=%2300ADD8">
-    <img src="https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk&logoColor=%23FFFFFF&color=%23000000">
+    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB">
+    <img src="https://img.shields.io/badge/typescript-blue?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF&color=%233178C6">
+    <img src="https://img.shields.io/badge/haskell-purple?style=for-the-badge&logo=haskell&logoColor=%23FFFFFF&color=%235D4F85">
     <img src="https://img.shields.io/badge/rust-black?style=for-the-badge&logo=rust&logoColor=%23FFFFFF&color=%23000000">
     <img src="https://img.shields.io/badge/elixir-purple?style=for-the-badge&logo=elixir&logoColor=%23FFFFFF&color=%234B275F">
     <img src="https://img.shields.io/badge/shell-green?style=for-the-badge&logo=gnubash&logoColor=%23FFFFFF&color=%234EAA25">
@@ -114,16 +113,14 @@ Here are some ideas to get you started:
     <img src="https://img.shields.io/badge/tailwind-cyan?style=for-the-badge&logo=tailwindcss&logoColor=%23FFFFFF&color=%2306B6D4">
     <img src="https://img.shields.io/badge/react-cyan?style=for-the-badge&logo=react&logoColor=%23000000&color=%2361DAFB">
     <img src="https://img.shields.io/badge/vue-green?style=for-the-badge&logo=vuedotjs&logoColor=%23FFFFFF&color=%234FC08D">
-    <img src="https://img.shields.io/badge/tanstack-ivory?style=for-the-badge&logo=tanstack&logoColor=%23000000&color=%23ECE8D1">
+    <img src="https://img.shields.io/badge/alpinejs-lightblue?style=for-the-badge&logo=alpinedotjs&logoColor=%23000000&color=%238BC0D0">
     
   <h3>Backend</h3>
     <img src="https://img.shields.io/badge/node.js-cyan?style=for-the-badge&logo=nodedotjs&logoColor=%23FFFFFF&color=%235FA04E">
     <img src="https://img.shields.io/badge/nestjs-pink?style=for-the-badge&logo=nestjs&logoColor=%23FFFFFF&color=%23E0234E">
     <img src="https://img.shields.io/badge/fastify-black?style=for-the-badge&logo=fastify&logoColor=%23FFFFFF&color=%23000000">
     <img src="https://img.shields.io/badge/hono-orange?style=for-the-badge&logo=hono&logoColor=%23FFFFFF&color=%23E36002">
-    <!-- <img src="https://img.shields.io/badge/laravel-red?style=for-the-badge&logo=laravel&logoColor=%23FFFFFF&color=%23FF2D20"> -->
     <img src="https://img.shields.io/badge/gin-blue?style=for-the-badge&logo=gin&logoColor=%23FFFFFF&color=%23008ECF">
-    <img src="https://img.shields.io/badge/spring-green?style=for-the-badge&logo=spring&logoColor=%23FFFFFF&color=%236DB33F">
     <img src="https://img.shields.io/badge/actix-black?style=for-the-badge&logo=actix&logoColor=%23FFFFFF&color=%23000000">
 
   <h3>Database, Cache, and Message Broker</h3> 
@@ -140,92 +137,3 @@ Here are some ideas to get you started:
     <img src="https://img.shields.io/badge/prometheus-orange?style=for-the-badge&logo=prometheus&logoColor=%23FFFFFF&color=%23E6522C">
 
 </details>
-<!-- <p align="center">
-  <a href="https://kernel.org/">
-    <img src="https://img.shields.io/badge/linux-yellow?style=for-the-badge&logo=linux&logoColor=%23000000&color=%23FCC624" />
-  </a>
-  <a href="https://www.gnu.org/software/bash/">
-    <img src="https://img.shields.io/badge/shell-green?style=for-the-badge&logo=gnubash&logoColor=%23FFFFFF&color=%234EAA25" />
-  </a>
-  <a href="https://www.python.org/">
-    <img src="https://img.shields.io/badge/python-blue?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB" />  
-  </a>
-  <a href="https://numpy.org/">
-    <img src="https://img.shields.io/badge/numpy-blue?style=for-the-badge&logo=numpy&logoColor=%23ffffff&color=%23013243" />
-  </a>
-  <a href="https://pandas.pydata.org/">
-    <img src="https://img.shields.io/badge/pandas-blue?style=for-the-badge&logo=pandas&logoColor=%23ffffff&color=%23150458" />
-  </a>
-  <a href="https://pola.rs/">
-    <img src="https://img.shields.io/badge/polars-blue?style=for-the-badge&logo=polars&logoColor=%23ffffff&color=%230075FF" />
-  </a>
-  <a href="https://scikit-learn.org/stable/">
-    <img src="https://img.shields.io/badge/scikitlearn-orange?style=for-the-badge&logo=scikitlearn&logoColor=%23ffffff&color=%23F7931E" />
-  </a>
-  <a href="https://pytorch.org/">
-    <img src="https://img.shields.io/badge/pytorch-red?style=for-the-badge&logo=pytorch&logoColor=%23ffffff&color=%23EE4C2C" />
-  </a>
-  <a href="https://fastapi.tiangolo.com/">
-    <img src="https://img.shields.io/badge/fastapi-green?style=for-the-badge&logo=fastapi&logoColor=%23FFFFFF&color=%23009688" />
-  </a>
-  <a href="https://go.dev/">
-    <img src="https://img.shields.io/badge/go-blue?style=for-the-badge&logo=go&logoColor=%23ffffff&color=%2300ADD8" />
-  </a>
-  <a href="https://gin-gonic.com/en/">
-    <img src="https://img.shields.io/badge/gin-blue?style=for-the-badge&logo=gin&logoColor=%23FFFFFF&color=%23008ECF">
-  </a>
-  <a href="https://www.c-language.org/">
-    <img src="https://img.shields.io/badge/c-gray?style=for-the-badge&logo=c&logoColor=%23FFFFFF&color=%23A8B9CC" />
-  </a>
-  <a href="https://rust-lang.org/">
-    <img alt="Static Badge" src="https://img.shields.io/badge/rust-black?style=for-the-badge&logo=rust&logoColor=%23FFFFFF&color=%23000000">
-  </a>
-  <a href="https://ecma-international.org/publications-and-standards/standards/ecma-262/">
-    <img src="https://img.shields.io/badge/javascript-yellow?style=for-the-badge&logo=javascript&logoColor=%23000000&color=%23F7DF1E" />
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://img.shields.io/badge/typescript-blue?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF&color=%233178C6" />
-  </a>
-  <a href="https://nodejs.org/">
-    <img src="https://img.shields.io/badge/nodejs-green?style=for-the-badge&logo=nodedotjs&logoColor=%23FFFFFF&color=%235FA04E" />
-  </a>
-  <a href="https://bun.sh/">
-    <img src="https://img.shields.io/badge/bun-black?style=for-the-badge&logo=bun&logoColor=%23FFFFFF&color=%23000000" />
-  </a>
-  <a href="https://react.dev/">
-    <img src="https://img.shields.io/badge/react-cyan?style=for-the-badge&logo=react&logoColor=%23000000&color=%2361DAFB" />
-  </a>
-  <a href="https://www.php.net/">
-    <img src="https://img.shields.io/badge/php-lavender?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4" />
-  </a>
-  <a href="https://laravel.com/">
-    <img src="https://img.shields.io/badge/laravel-orange?style=for-the-badge&logo=laravel&logoColor=%23FFFFFF&color=%23FF2D20" />
-  </a>
-  <!-- <a href="https://elixir-lang.org/">
-    <img src="https://img.shields.io/badge/elixir-purple?style=for-the-badge&logo=elixir&logoColor=%23FFFFFF&color=%234B275F" />
-  </a> -->
-  <!-- <a href="https://duckdb.org/">
-    <img src="https://img.shields.io/badge/duckdb-yellow?style=for-the-badge&logo=duckdb&logoColor=%23000000&color=%23FFF000" />
-  </a>
-  <a href="https://mariadb.org/">
-    <img src="https://img.shields.io/badge/mariadb-blue?style=for-the-badge&logo=mariadb&logoColor=%23FFFFFF&color=%23003545" />
-  </a>
-  <a href="https://www.postgresql.org/">
-    <img src="https://img.shields.io/badge/postgresql-blue?style=for-the-badge&logo=postgresql&logoColor=%23FFFFFF&color=%234169E1" />
-  </a>
-  <a href="https://sqlite.org/">
-    <img src="https://img.shields.io/badge/sqlite-blue?style=for-the-badge&logo=sqlite&logoColor=%23FFFFFF&color=%23003B57" />
-  </a>
-  <a href="https://redis.io/">
-    <img src="https://img.shields.io/badge/redis-red?style=for-the-badge&logo=redis&logoColor=%23FFFFFF&color=%23FF4438" />
-  </a>
-  <a href="https://valkey.io/">
-    <img src="https://img.shields.io/badge/valkey-indigo?style=for-the-badge&color=%232D2471" />
-  </a>
-  <a href="https://podman.io/">
-    <img src="https://img.shields.io/badge/podman-purple?style=for-the-badge&logo=podman&logoColor=%23FFFFFF&color=%23892CA0" />
-  </a>
-</p> -->
-
-<!-- <img src="https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk&logoColor=%23ffffff&color=%23000000" /> -->
-<!-- <img src="https://img.shields.io/badge/spring-green?style=for-the-badge&logo=spring&logoColor=%23ffffff&color=%236DB33F" /> -->
