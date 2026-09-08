@@ -5,6 +5,11 @@
 <p align="center"> 
   <img src="mamitomoe.gif" style="display: block; margin: 0 auto; width: 400px; height: auto;" />
 </p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,c,cpp,go,rust,actix,yew,linux,sqlite,postgres,redis,rabbitmq,git,bash,sklearn" />
+  </a>
+</p>
 
 <h3 align="center">
   Visitor Count
@@ -20,67 +25,51 @@
 - 🧠 I like to combine **mathematics**, **computer science**, and **physics** to solve problems. 
 
 <details>
-  <summary> <code>(Click to expand) Interests:</code> </summary>
+  <summary><h4>Interests:</h4></summary>
   <blockquote>
-    Mathematical Physics
-    - Discrete Mathematics
-    - Statistics
-    - Information Theory
-    - Data Engineering
-    - Data Mining
-    - Digital Image Processing
-    - Cybersecurity
-    - Cryptography (and Cipherpunk)
-    - UNIX-like Operating Systems
-    - AI
-    - Machine Learning
-    - MLOps
-    - Backend Development
-    - Distributed Systems
-    - Scientific Computing
-    - Quantum Computing
-    - Scientific Research
-    - Computational Thinking
-    - Critical Thinking
-    - Literature
-    - Story Telling
-    - Language Learning
-    - Science Fiction
-    - Military Fiction
-    - Dark Fantasy
-    - Magical Girl
-    - Animecore
-    - Philosophy
-    - History
+    <ul>
+      <li>
+        Mathematics
+        <ul>
+          <li>Analysis (Real, Complex, Functional)</li>
+          <li>Algebraic Structures</li>
+          <li>Number Theory</li>
+        </ul>
+      </li>
+      <li>
+        Physics
+        <ul>
+          <li>Mechanics</li>
+          <li>Electromagnetism</li>
+          <li>Astrophysics</li>
+        </ul>
+      </li>
+      <li>
+        Theoretical Computer Science
+        <ul>
+          <li>Automata Theory</li>
+          <li>Cryptography</li>
+          <li>Quantum Computing</li>
+        </ul>
+      </li>
+      <li>Data Engineering</li>
+      <li>UNIX-like Operating Systems</li>
+      <li>Cybersecurity</li>
+      <li>Reverse Engineering</li>
+      <li>Cryptography</li>
+      <li>Backend Development</li>
+      <li>Distributed Systems</li>
+      <li>Scientific Computing</li>
+      <li>Quantum Computing</li>
+      <li>Science Research</li>
+      <li>Philosophy</li>
+      <li>Animecore</li>
+      <li>Science Fiction</li>
+      <li>Military Fiction</li>
+      <li>Magical Girl</li>
+      <li>Dark Fantasy</li>
+    </ul>
   </blockquote>
 </details>
 
 ---
-
-## 🖥️ Tech Stack
-  
-Stuff I would like to use, including those I'm currently learning.
-
-### Programming Languages
-
-![Programming Languages](https://go-skill-icons.vercel.app/api/icons?i=js,ts,python,cpp,go,elixir)
-
-### Database and Caching Systems
-
-![Database & Cache](https://go-skill-icons.vercel.app/api/icons?i=sqlite,postgresql,redis,duckdb,milvus,neo4j)
-
-### Web Development
-
-![Web Development](https://go-skill-icons.vercel.app/api/icons?i=nodejs,pnpm,bun,tailwind,alpinejs,solidjs,daisyui,elysia,fiber,graphql)
-
-### Data Science, AI, and ML
-
-![Data Science + AI + ML](https://go-skill-icons.vercel.app/api/icons?i=numpy,scipy,pandas,polars,sklearn,pytorch,jax,langchain,huggingface,r)
-
-### DevOps
-
-![DevOps](https://go-skill-icons.vercel.app/api/icons?i=podman,kubernetes,ansible)
-
-### Other Tools
-
-![Other Tools](https://go-skill-icons.vercel.app/api/icons?i=git,postman,inkscape,krita)
