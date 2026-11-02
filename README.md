@@ -7,7 +7,7 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,go,rust,actix,yew,linux,sqlite,postgres,redis,rabbitmq,git,bash,sklearn" />
+    <img src="https://skillicons.dev/icons?i=linux,python,c,cpp,js,ts,nodejs,bun,elysia,react,alpinejs,fastapi,sklearn,pytorch,sqlite,postgres,redis,rabbitmq,git,bash&perline=10" />
   </a>
 </p>
 
