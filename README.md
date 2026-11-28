@@ -7,7 +7,7 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,python,c,cpp,js,ts,nodejs,bun,elysia,react,alpinejs,fastapi,sklearn,pytorch,sqlite,postgres,redis,rabbitmq,git,bash&perline=10" />
+    <img src="https://skillicons.dev/icons?i=linux,python,go,cpp,ts,nodejs,bun,elysia,svelte,alpinejs,fastapi,sklearn,pytorch,sqlite,postgres,redis,rabbitmq,git,bash,graphql&perline=10&theme=dark" />
   </a>
 </p>
 
@@ -31,16 +31,18 @@
       <li>
         Mathematics
         <ul>
-          <li>Analysis (Real, Complex, Functional)</li>
-          <li>Algebraic Structures</li>
-          <li>Number Theory</li>
+          <li>Analysis (Real and Complex)</li>
+          <li>Abstract Algebra</li>
+          <li>Algebraic Geometry</li>
+          <li>Differential Geometry</li>
         </ul>
       </li>
       <li>
         Physics
         <ul>
           <li>Mechanics</li>
-          <li>Electromagnetism</li>
+          <li>High-Energy Physics</li>
+          <li>Quantum Mechanics</li>
           <li>Astrophysics</li>
         </ul>
       </li>
